@@ -805,6 +805,14 @@
                             <i class="fas fa-cash-register"></i> Pay Station Cash Log
                         </a>
                     </li>
+                    @if (isAdmin)
+                    {
+                        <li class="sidebar-submenu-item">
+                            <a href="/ConvenienceFeeReport" class="sidebar-submenu-link" data-tab-title="Convenience Fee Report" data-tab-icon="fas fa-coins">
+                                <i class="fas fa-coins"></i> Convenience Fee Report
+                            </a>
+                        </li>
+                    }
                 </ul>
             </li>
 
@@ -824,6 +832,11 @@
                         <li class="sidebar-submenu-item">
                             <a href="/EmailConfig" class="sidebar-submenu-link" data-tab-title="Email Config" data-tab-icon="fas fa-envelope-open-text">
                                 <i class="fas fa-envelope-open-text"></i> Email
+                            </a>
+                        </li>
+                        <li class="sidebar-submenu-item">
+                            <a href="/SmsConfig" class="sidebar-submenu-link" data-tab-title="SMS Config" data-tab-icon="fas fa-sms">
+                                <i class="fas fa-sms"></i> SMS
                             </a>
                         </li>
                         <li class="sidebar-submenu-item">
